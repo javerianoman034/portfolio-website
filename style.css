@@ -1,0 +1,35 @@
+.pic img{
+    width: 1600px;
+    height: 600px;
+} 
+.profile-pic img{
+    border-radius:100px;
+    margin-left: 650px;
+}
+h3{
+    text-align: center;
+    text-decoration: underline;
+}
+.button button{
+    text-align: center;
+    border-radius: 10px;
+    background-color: black;
+    color: antiquewhite;
+    margin-left:45%;
+    width: 100px;
+    height:80px;
+   
+}
+h2{
+    text-align:center ;
+}
+.card img{
+    height: 600px;
+    
+   
+}
+.card{
+    text-align: center; 
+    margin-left: 450px;
+}
+    
